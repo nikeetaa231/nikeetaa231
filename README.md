@@ -38,7 +38,7 @@ maintainable full-stack solutions in **remote-first environments**.
 
 ### 💼 Selected Work
 - **AllVehicleContracts (UK):** Admin dashboard, CRM system, and public website
-- **ui.kws3media:** Reusable SvelteKit UI systems and admin templates for client projects
+- **ui.kws3media:** Reusable SvelteKit UI systems and admin templates for client projects (https://ui.kws3.media/)
 
 ---
 
